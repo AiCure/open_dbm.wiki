@@ -24,5 +24,8 @@ All of the following considerations apply to both audio that is part of a video 
 
 * Given the package will process variables from any audio that is inputted, that includes any background noise that may be part of the file. Background noise will lead to a lower signal-to-noise ratio for all audio marker calculations and should be minimized whenever possible. If an audio file has sustained background noise (e.g. a fan, a murmur in a room, it may be possible to use background noise removal tools to filter out such noise (e.g. check out the logmmse method). Future versions of this package may conduct such background noise removal automatically; in this version, the user is responsible for conducting it themselves.
 
-## What if I'm going to be collecting my own audio or video?
+## What if I'm going to be collecting my own video or audio?
 
+In a situation where the user will be collecting their own data rather than processing a previously collected dataset, they have the opportunity to conduct the data collection in a way that ensures high signal-to-noise ratio when processing biomarker variables.
+
+### When collecting video 
