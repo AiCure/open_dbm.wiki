@@ -14,8 +14,15 @@ To calculate any of the facial and/or movement markers, not just any video will 
 
 * And lastly, be cognizant of the data quality. This includes ensuring that the face is close enough to the camera that individual features are distinguishable, that lighting is consistent across the face e.g. there are no strong shadows, etc. that are going across the face, which could affect the calculations. It is also important that the entirety of the face is in the frame, which can sometimes be an issue if the face is too close to the camera e.g. if the individual is recording on a smartphone front-facing camera and bring it close to the their face to speak.
 
+![](https://github.com/AiCure/open_dbm/blob/master/images/Figure%20–%20Video%20and%20audio%20guidelines%2C%20calculation%20of%20visual%20markers.jpg)
+
 ### For calculation of audio markers
 
 All of the following considerations apply to both audio that is part of a video or audio collected independently.
 
-* 
+* If there is empty space at the beginning and end of an audio file, it is advised that the file is cropped at the head and the tail to ensure that the empty space does not contribute to downstream calculations. However, this does not mean that all empty space _during_ speech should be cropped out considering those pauses in speech may actually be biomarkers of health and functioning. However, if the user's audio file contains separate sections of speech, then it is recommended that the file is trimmed accordingly.
+
+* Given the package will process variables from any audio that is inputted, that includes any background noise that may be part of the file. Background noise will lead to a lower signal-to-noise ratio for all audio marker calculations and should be minimized whenever possible. If an audio file has sustained background noise (e.g. a fan, a murmur in a room, it may be possible to use background noise removal tools to filter out such noise (e.g. check out the logmmse method). Future versions of this package may conduct such background noise removal automatically; in this version, the user is responsible for conducting it themselves.
+
+## What if I'm going to be collecting my own audio or video?
+
