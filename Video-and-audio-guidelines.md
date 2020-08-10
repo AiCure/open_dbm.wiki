@@ -1,0 +1,4 @@
+By design, the package will calculate variables from all the data that is inputted. For example, if an audio file starts with a little bit of silence, followed by a few seconds of speech, and then ends with a few more seconds of silence, then the package will provide measurements for the entirety of the audio file; not just the part with the speech. Naturally, this can lead to a lower signal-to-noise ratio, which one would want to avoid. Hence, for the best results, it is important that the data being inputted has undergone some sort of preprocessing before it is passed through the package. This page will try to (a) comment on what steps can be carried out to best prepare a file before it is processed and (b) make suggestions on how to _collect_ the data in the first place in case that is applicable to the user.
+
+## What kind of video and audio can this package process?
+
