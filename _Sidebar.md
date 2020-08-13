@@ -1,4 +1,4 @@
-### Home
+### [Home](https://github.com/AiCure/open_dbm/wiki)
 ### Getting started
 ### Tutorial
 ### Documentation
