@@ -8,4 +8,7 @@ Please be familiar with the package’s license before downloading and using its
 
 * Getting started
 * Example tutorial
+* Full documentation
 * Video and audio guidelines
+* Frequently Asked Questions
+* Software License
