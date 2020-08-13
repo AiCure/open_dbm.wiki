@@ -6,4 +6,3 @@
 ### FAQs
 ### License
 ### Contact
-![AiCure, LLC](https://aicure.com/)
