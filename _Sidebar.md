@@ -2,7 +2,7 @@
 ### [Getting started](https://github.com/AiCure/open_dbm/wiki/Getting-Started)
 ### [Tutorial](https://github.com/AiCure/open_dbm/wiki/Tutorial)
 ### [Documentation](https://github.com/AiCure/open_dbm/wiki/Documentation)
-### Data guidelines
+### [Data guidelines](https://github.com/AiCure/open_dbm/wiki/Data-guidelines)
 ### FAQs
 ### [License](https://github.com/AiCure/open_dbm/wiki/OpenDBM-License)
 ### Contact
