@@ -1,4 +1,4 @@
-* OpenDBM home
+* Home
 * Getting started
 * Tutorial
 * Documentation
