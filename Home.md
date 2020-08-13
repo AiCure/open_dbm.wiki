@@ -6,9 +6,10 @@ OpenDBM was developed by a team at [AiCure](www.aicure.com)––a healthcare te
 
 Please be familiar with the package’s license before downloading and using its functionalities. If you have any questions, please contact us at info@aicure.com.
 
-* Getting started
-* Example tutorial
-* Full documentation
-* Video and audio guidelines
-* Frequently Asked Questions
-* Software License
+* [Getting started](https://github.com/AiCure/open_dbm/wiki/Getting-Started)
+* [Tutorial](https://github.com/AiCure/open_dbm/wiki/Tutorial)
+* [Documentation](https://github.com/AiCure/open_dbm/wiki/Documentation)
+* [Data guidelines](https://github.com/AiCure/open_dbm/wiki/Data-guidelines)
+* [Frequently asked questions](https://github.com/AiCure/open_dbm/wiki/Frequently-Asked-Questions)
+* [Software license](https://github.com/AiCure/open_dbm/wiki/OpenDBM-License)
+* [Contact](https://github.com/AiCure/open_dbm/wiki/Contact)
