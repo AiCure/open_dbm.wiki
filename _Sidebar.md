@@ -1,6 +1,6 @@
 ### [Home](https://github.com/AiCure/open_dbm/wiki)
 ### [Getting started](https://github.com/AiCure/open_dbm/wiki/Getting-Started)
-### Tutorial
+### [Tutorial](https://github.com/AiCure/open_dbm/wiki/Tutorial)
 ### Documentation
 ### Data guidelines
 ### FAQs
