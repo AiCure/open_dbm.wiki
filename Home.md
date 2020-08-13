@@ -1,4 +1,3 @@
-![](https://github.com/AiCure/open_dbm/blob/master/images/Homepage%20header.jpg)
 # OpenDBM
 
 OpenDBM allows for quantification of behavioral characteristics from video and audio data of individual behavior for measurement of digital biomarkers of health and functioning. It uses established methods in computer vision, audio processing, and natural language processing to execute its functionality.
