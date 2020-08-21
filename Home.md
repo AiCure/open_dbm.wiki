@@ -2,17 +2,13 @@
 
 OpenDBM is a freely available software library for calculation of digital biomarkers from video and audio data. 
 
-*What are digital biomarkers?*
+### What are digital biomarkers?
 
 Biomarkers are observable characteristics of health used to measure disease severity. When calculated using technologies such as smartphones, wearables, or sensors, digital biomarkers measure health with greater sensitivity and objectivity than traditional clinical measures.
 
-*What digital biomarkers does this library measure?*
+### What digital biomarkers does this library measure?
 
-OpenDBM quantifies visual and auditory behavior such as *facial expressivity, vocal acoustics, speech characteristics, and patterns of movement*. In doing so, it objectively measures symptomatology such as mood, psychiatric health, social functioning, psychomotor retardation, and tremor, among others.
-
-***
-
-OpenDBM was developed by a team at [AiCure](www.aicure.com)––a healthcare tech startup based in New York City––with the aim to provide access to tools developed by its R&D and Engineering teams to the wider scientific and medical community. It also allows for visibility into and further validation of the methods used by AiCure to calculate digital biomarkers in the context of clinical research and population health.
+OpenDBM quantifies visual and auditory behavior such as **facial expressivity, vocal acoustics, speech characteristics, and patterns of movement**. In doing so, it objectively measures symptomatology such as mood, psychiatric health, social functioning, psychomotor retardation, and tremor, among others.
 
 Please be familiar with the package’s license before downloading and using its functionalities. 
 
@@ -26,3 +22,7 @@ If you have any questions, please contact us at info@aicure.com.
 * [Publications](https://github.com/AiCure/open_dbm/wiki/Publications)
 * [Software license](https://github.com/AiCure/open_dbm/wiki/OpenDBM-License)
 * [Contact](https://github.com/AiCure/open_dbm/wiki/Contact)
+
+***
+
+OpenDBM was developed by a team at [AiCure](www.aicure.com)––a healthcare tech startup based in New York City––with the aim to provide access to tools developed by its R&D and Engineering teams to the wider scientific and medical community. It also allows for visibility into and further validation of the methods used by AiCure to calculate digital biomarkers in the context of clinical research and population health.
