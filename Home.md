@@ -8,7 +8,7 @@ Biomarkers are observable characteristics of health used to measure disease seve
 
 ### What digital biomarkers does this library measure?
 
-OpenDBM quantifies visual and auditory behavior such as **facial expressivity, vocal acoustics, speech characteristics, and patterns of movement**. For the complete list of digital biomarkers calculated, please read the provided [documentation](https://github.com/AiCure/open_dbm/wiki/Documentation), which also outlines the methodology behind the calculation of each digital biomarker.
+OpenDBM quantifies visual and auditory behavior such as **facial expressivity, vocal acoustics, speech characteristics, and patterns of movement**. For the complete list of digital biomarkers calculated, read the provided [documentation](https://github.com/AiCure/open_dbm/wiki/Documentation), which also outlines the methods behind the calculations.
 
 Please be familiar with the package’s license before downloading and using its functionalities. 
 
