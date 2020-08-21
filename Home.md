@@ -1,6 +1,6 @@
 # OpenDBM
 
-OpenDBM is a freely available non-commercial software library for calculation of digital biomarkers from video and audio data. 
+OpenDBM is a freely available software library for non-commercial use that calculates digital biomarkers from video and audio. 
 
 ### What are digital biomarkers?
 
