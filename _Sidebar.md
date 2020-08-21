@@ -4,6 +4,7 @@
 ### [Documentation](https://github.com/AiCure/open_dbm/wiki/Documentation)
 ### [Data guidelines](https://github.com/AiCure/open_dbm/wiki/Data-guidelines)
 ### [FAQs](https://github.com/AiCure/open_dbm/wiki/Frequently-Asked-Questions)
+### [Publications](https://github.com/AiCure/open_dbm/wiki/Publications)
 ### [License](https://github.com/AiCure/open_dbm/wiki/OpenDBM-License)
 ### [Contact](https://github.com/AiCure/open_dbm/wiki/Contact)
 ![AiCure](https://mma.prnewswire.com/media/1022858/AiCure_Logo.jpg?p=publish&w=200)
