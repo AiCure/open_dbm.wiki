@@ -2,8 +2,6 @@
 
 **Python library for calculation of digital biomarkers from video and audio of individual behavior.**
 
-*Freely available for non-commercial use – see [license](https://github.com/AiCure/open_dbm/blob/master/license.txt).*
-
 ### What are digital biomarkers?
 
 Biomarkers are observable characteristics of health used to measure disease severity. When calculated using technologies such as smartphones, wearables, or sensors, digital biomarkers measure health with greater sensitivity and objectivity than traditional clinical measures.
@@ -12,7 +10,7 @@ Biomarkers are observable characteristics of health used to measure disease seve
 
 OpenDBM quantifies visual and auditory behavior such as **facial expressivity, vocal acoustics, speech characteristics, and patterns of movement**. For the complete list of digital biomarkers calculated, read the provided [documentation](https://github.com/AiCure/open_dbm/wiki/Documentation), which also outlines the methods behind the calculations.
 
-Please be familiar with the package’s license before downloading and using its functionalities. 
+Please be familiar with the package’s [license](https://github.com/AiCure/open_dbm/blob/master/license.txt) before downloading and using its functionalities. 
 
 If you have any questions, please contact us at info@aicure.com.
 
