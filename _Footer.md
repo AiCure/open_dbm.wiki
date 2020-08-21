@@ -1,1 +1,0 @@
-Feel free to contact us at info@aicure.com
