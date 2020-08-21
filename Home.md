@@ -1,8 +1,8 @@
 # OpenDBM
 
-Python library for calculation of digital biomarkers from video and audio of individual behavior.
+**Python library for calculation of digital biomarkers from video and audio of individual behavior.**
 
-Freely available for non-commercial use – see [license](https://github.com/AiCure/open_dbm/blob/master/license.txt).
+*Freely available for non-commercial use – see [license](https://github.com/AiCure/open_dbm/blob/master/license.txt).*
 
 ### What are digital biomarkers?
 
