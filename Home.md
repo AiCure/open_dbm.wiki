@@ -8,7 +8,7 @@ Biomarkers are observable characteristics of health used to measure disease seve
 
 ### What digital biomarkers does this library measure?
 
-OpenDBM quantifies visual and auditory behavior such as **facial expressivity, vocal acoustics, speech characteristics, and patterns of movement**. In doing so, it objectively measures symptomatology such as mood, psychiatric health, social functioning, psychomotor retardation, and tremor, among others.
+OpenDBM quantifies visual and auditory behavior such as **facial expressivity, vocal acoustics, speech characteristics, and patterns of movement**. For the complete list of digital biomarkers calculated, please read the documentation, which also outlines the methodology behind the calculation of each digital biomarker.
 
 Please be familiar with the package’s license before downloading and using its functionalities. 
 
