@@ -14,7 +14,7 @@ For full documentation on OpenDBM including how to download, install, and use th
 
 * Version 1.0 documentation
 
-If at any stage of using OpenDBM i.e. during installation, use, or analysis, you are having difficulties or experiencing problems with using the software according to the instructions provided in the documentation, please raise the concern using the Issues feature on the OpenDBM GitHub repository so that all such communications are documented in case other users run into similar issues in the future. 
+If at any stage of using OpenDBM i.e. during installation, use, or analysis, you are having difficulties or experiencing problems with using the software according to the instructions provided in the documentation, please raise the concern using the [Issues](https://github.com/AiCure/open_dbm/issues) feature on the OpenDBM GitHub repository so that all such communications are documented in case other users run into similar issues in the future. 
 
 ## Publications
 
