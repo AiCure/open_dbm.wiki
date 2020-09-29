@@ -1,4 +1,4 @@
-**This page attempts to list all publications that use OpenDBM. If your publication is not listed here, please contact help@aicure.com to get it added. **
+**This page attempts to list all publications that use OpenDBM. If your publication is not listed here, please contact help@aicure.com to get it added.**
 
 > Galatzer-Levy, I., Abbas, A., Yadav, V., Koesmahargyo, V., Aghjayan, A., Marecki, S., ... & Sauder, C. (2020). Remote digital measurement of visual and auditory markers of Major Depressive Disorder severity and treatment response. medRxiv.
 
