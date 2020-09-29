@@ -18,7 +18,7 @@ If at any stage of using OpenDBM i.e. during installation, use, or analysis, you
 
 ## Publications
 
-We ask that all projects that use OpenDBM for calculation of digital biomarkers both reference the use of the package and append the list of publications here with any published work. For the full list of publications where OpenDBM has been used, click here.
+We ask that all projects that use OpenDBM for calculation of digital biomarkers both reference the use of the package and append the list of publications here with any published work. For the full list of publications where OpenDBM has been used, click [here](https://github.com/AiCure/open_dbm/wiki/Publications).
 
 ## License
 
