@@ -8,8 +8,24 @@ OpenDBM is designed for ease of use, expanding the availability of such tools to
 
 Our hope is that it encourages researchers to use objective quantification of behavior in their analyses and through individual contributions becomes a central repository of novel methods in digital phenotyping.
 
-***
-
 ## Documentation
 
-For full documentation of the package
+For full documentation on OpenDBM including how to download, install, and use the package, the full list of digital biomarkers calculated along with their variable names, and guidelines on the type of data that can be processed, click on the link below:
+
+* Version 1.0 documentation
+
+If at any stage of using OpenDBM i.e. during installation, use, or analysis, you are having difficulties or experiencing problems with using the software according to the instructions provided in the documentation, please raise the concern using the Issues feature on the OpenDBM GitHub repository so that all such communications are documented in case other users run into similar issues in the future. 
+
+## Publications
+
+We ask that all projects that use OpenDBM for calculation of digital biomarkers both reference the use of the package and append the list of publications here with any published work. For the full list of publications where OpenDBM has been used, click here.
+
+## License
+
+OpenDBM is published under the X license, meaning it is free to use for research purposes with appropriate attribution; if you wish to use OpenDBM in a commercial context, please contact the team at AiCure.
+
+## Contact
+
+OpenDBM was developed by the Research and Development team at AiCure––a healthcare technology startup based in New York City––with the aim to provide access to tools developed by its team to the wider scientific and research community. 
+
+It allows for visibility into and further validation of the methods used by AiCure to calculate digital biomarkers in the context of clinical research and population health. For any questions or comments, please contact AiCure at help@aicure.com.
