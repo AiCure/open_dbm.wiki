@@ -1,0 +1,1 @@
+OpenDBM was launched on October 5th 2020 with virtual trainings for early adopters of the package. Recordings of those trainings and links to the resources provided can be found on this page. 
