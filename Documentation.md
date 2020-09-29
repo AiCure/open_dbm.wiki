@@ -6,6 +6,6 @@ If at any stage of using OpenDBM i.e. during installation, use, or analysis, you
 
 ***
 
-## Virtual Training
+#### Virtual Training
 
 OpenDBM was launched on October 5th, 2020 with a series of virtual trainings for early adopters. A recording of one of the Zoom sessions for those trainings can be found [here](www.aicure.com).
