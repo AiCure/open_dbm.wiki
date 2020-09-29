@@ -10,7 +10,7 @@ Our hope is that it encourages researchers to use objective quantification of be
 
 ## Documentation
 
-For full documentation on OpenDBM including how to download, install, and use the package, the full list of digital biomarkers calculated along with their variable names, and guidelines on the type of data that can be processed, visit [Documentation](https://github.com/AiCure/open_dbm/wiki/Documentation).
+For full documentation on OpenDBM including how to download, install, and use the package, the full list of digital biomarkers calculated along with their variable names, and guidelines on the type of data that can be processed, click [here](https://github.com/AiCure/open_dbm/wiki/Documentation).
 
 ### [Version 1.0 documentation](https://docs.google.com/document/d/1_EdF0bwvIFSfxMbnaBi8sYz-134hKVvCq5D2twzyXP4/edit#)
 
