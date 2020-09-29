@@ -1,5 +1,7 @@
 **This page attempts to list all publications that use OpenDBM. If your publication is not listed here, please contact help@aicure.com to have it appended.**
 
+***
+
 Galatzer-Levy, I., Abbas, A., Yadav, V., Koesmahargyo, V., Aghjayan, A., Marecki, S., ... & Sauder, C. (2020). Remote digital measurement of visual and auditory markers of Major Depressive Disorder severity and treatment response. medRxiv.
 
 Abbas, A., Yadav, V., Smith, E., Ramjas, E., Rutter, S. B., Benavides, C., ... & Perez-Rodriguez, M. M. (2020). Computer vision-based assessment of motor functioning in schizophrenia: Use of smartphones for remote measurement of schizophrenia symptomatology. medRxiv.
