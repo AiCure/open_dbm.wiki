@@ -22,10 +22,10 @@ We ask that all projects that use OpenDBM for calculation of digital biomarkers 
 
 ## License
 
-OpenDBM is published under the X license, meaning it is free to use for research purposes with appropriate attribution; if you wish to use OpenDBM in a commercial context, please contact the team at AiCure.
+OpenDBM is published under the GNU AGPL 3.0 license.
 
 ## Contact
 
 OpenDBM was developed by the Research and Development team at AiCure––a healthcare technology startup based in New York City––with the aim to provide access to tools developed by its team to the wider scientific and research community. 
 
-It allows for visibility into and further validation of the methods used by AiCure to calculate digital biomarkers in the context of clinical research and population health. For any questions or comments, please contact AiCure at help@aicure.com.
+It allows for visibility into and further validation of the methods used by AiCure to calculate digital biomarkers in the context of clinical research and population health. For any questions or comments, please contact AiCure at opendbm@aicure.com.
