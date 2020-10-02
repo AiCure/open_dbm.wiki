@@ -24,7 +24,7 @@ We ask that all projects that use OpenDBM for calculation of digital biomarkers 
 
 Disease manifests itself in observable ways and clinicians have traditionally relied on qualitative observation to measure such behavior. Digital biomarkers lean on objective quantification of behavioral characteristics to measure disease symptomatology and effects of treatment. Below is a list of example neuropsychiatric disorders and behavioral characteristics that OpenDBM is helpful in measuring:
 
-* Major Depressive Disorder
+* [Major Depressive Disorder](https://github.com/AiCure/open_dbm/wiki/Major-Depressive-Disorder)
 * Schizophrenia
 * Parkinson's Disease
 * Post-Traumatic Stress Disorder
