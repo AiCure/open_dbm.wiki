@@ -18,9 +18,9 @@ MDD has been shown to be associated with changes in motor functioning [42-45]. I
 
 ***
 
-1 - Müller, M. J., Himmerich, H., Kienzle, B., & Szegedi, A. (2003). Differentiating moderate and severe depression using the Montgomery–Åsberg depression rating scale (MADRS). Journal of affective disorders, 77(3), 255-260.
+1. Müller, M. J., Himmerich, H., Kienzle, B., & Szegedi, A. (2003). Differentiating moderate and severe depression using the Montgomery–Åsberg depression rating scale (MADRS). Journal of affective disorders, 77(3), 255-260.
 
-2 - Bagby, R. M., Ryder, A. G., Schuller, D. R., & Marshall, M. B. (2004). The Hamilton Depression Rating Scale: has the gold standard become a lead weight?. American Journal of Psychiatry, 161(12), 2163-2177.
+2. Bagby, R. M., Ryder, A. G., Schuller, D. R., & Marshall, M. B. (2004). The Hamilton Depression Rating Scale: has the gold standard become a lead weight?. American Journal of Psychiatry, 161(12), 2163-2177.
 
 3 - Kroenke, K., & Spitzer, R. L. (2002). The PHQ-9: a new depression diagnostic and severity measure. Psychiatric annals, 32(9), 509-515.
 Bylsma, L. M., Morris, B. H., & Rottenberg, J. (2008). A meta-analysis of emotional reactivity in major depressive disorder. Clinical psychology review, 28(4), 676-691.
