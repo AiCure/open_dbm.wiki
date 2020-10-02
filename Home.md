@@ -16,7 +16,7 @@ For full documentation on OpenDBM including how to download, install, and use th
 
 If at any stage of using OpenDBM i.e. during installation, use, or analysis, you are having difficulties or experiencing problems with using the software according to the instructions provided in the documentation, please raise the concern using the [Issues](https://github.com/AiCure/open_dbm/issues) feature on the OpenDBM GitHub repository so that all such communications are documented in case other users run into similar issues in the future. 
 
-## Publications
+## Publications & Clinical Research
 
 We ask that all projects that use OpenDBM for calculation of digital biomarkers both reference the use of the package and append the list of publications here with any published work. For the full list of publications where OpenDBM has been used, click [here](https://github.com/AiCure/open_dbm/wiki/Publications).
 
