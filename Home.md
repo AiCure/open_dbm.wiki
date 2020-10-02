@@ -20,6 +20,17 @@ If at any stage of using OpenDBM i.e. during installation, use, or analysis, you
 
 We ask that all projects that use OpenDBM for calculation of digital biomarkers both reference the use of the package and append the list of publications here with any published work. For the full list of publications where OpenDBM has been used, click [here](https://github.com/AiCure/open_dbm/wiki/Publications).
 
+### Why measure digital biomarkers? 
+
+Disease manifests itself in observable ways and clinicians have traditionally relied on qualitative observation to measure such behavior. Digital biomarkers lean on objective quantification of behavioral characteristics to measure disease symptomatology and effects of treatment. Below is a list of example neuropsychiatric disorders and behavioral characteristics that OpenDBM is helpful in measuring:
+
+* Major Depressive Disorder
+* Schizophrenia
+* Parkinson's Disease
+* Post-Traumatic Stress Disorder
+* Chronic fatigue
+* Pain and anxiety
+
 ## License
 
 OpenDBM is published under the GNU AGPL 3.0 license.
