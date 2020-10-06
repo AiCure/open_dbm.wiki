@@ -8,6 +8,13 @@ OpenDBM is designed for ease of use, expanding the availability of such tools to
 
 Our hope is that it encourages researchers to use objective quantification of behavior in their analyses and through individual contributions becomes a central repository of novel methods in digital phenotyping.
 
+### Resources
+
+* [Installation instructions](https://youtu.be/CfNFBcf41u0)
+* [Usage instructions](https://youtu.be/TKON5UcxrwQ)
+* [Sample data analysis](https://youtu.be/QQY_QA1Y5BM)
+* [Recording of Training Webinar](https://www.youtube.com/watch?v=PNS-TQX5CFc)
+
 ## Documentation
 
 For full documentation on OpenDBM including how to download, install, and use the package, the full list of digital biomarkers calculated along with their variable names, guidelines on the type of data that can be processed, and recordings of trainings that have been conducted, click [here](https://github.com/AiCure/open_dbm/wiki/Documentation) or see the link to the latest version's documentation below.
