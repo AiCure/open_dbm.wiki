@@ -56,3 +56,4 @@ Schizophrenia has been shown to be associated with changes in motor functioning 
 36. 	Walther S, Horn H, Razavi N, Koschorke P, Müller TJ, Strik W. Quantitative Motor Activity Differentiates Schizophrenia Subtypes. Neuropsychobiology [Internet]. 2009 [cited 2020 May 29];60(2):80–6. Available from: https://www.karger.com/Article/FullText/236448
 37. 	Jahn T, Cohen R, Hubmann W, Mohr F, Köhler I, Schlenker R, et al. The Brief Motor Scale (BMS) for the assessment of motor soft signs in schizophrenic psychoses and other psychiatric disorders. Psychiatry Res. 2006 Jun 15;142(2–3):177–89.
 
+
