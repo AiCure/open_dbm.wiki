@@ -2,7 +2,7 @@ There are a large set of Parkinson’s Disease (PD) symptoms that are observable
 quantifiable based on visual and auditory information. This includes changes in mood, eye
 blink rates, facial tremor, vocal tremor, asymmetric facial masking, and overall facial masking.
 
-Facial Masking
+### Facial masking
 
 Facial masking, or decreased facial muscle activity, is a core symptom of PD [1]. We assess
 facial masking as variability in movement of facial landmarks captured on the patients face
