@@ -1,6 +1,6 @@
 Schizophrenia is characterized by distortions in thinking, perception, emotions, language, sense of self and behaviour. Behavioural characteristics of schizophrenia are generally categorized into positive (hallucinations, delusions) and negative (blunted affect, social avoidance) symptoms. Traditional clinical assessments are administered by a trained rater through patient observation [1,2]. OpenDBM captures these visual and auditory behaviors to calculate digital biomarkers indicative of schizophrenia symptom severity, which can be used to assess disease progression and treatment efficacy in clinical trials. An overview of digital biomarkers for schizophrenia calculated by OpenDBM along with the methods used is provided below. 
 
-###Facial expressivity and mood
+### Facial expressivity and mood
 
 Patients with schizophrenia show blunted affect i.e. decreased expressivity in the face [3,4], a possible result of psychomotor retardation and changes in mood [5–8]. In addition to blunted affect, patients show increased expressivity of negative emotions both during free behavior and expressions evoked on cue [9–13]. Using a computer vision-based approach to the Facial Action Coding System [14–16], OpenDBM objectively quantifies facial expressivity and derives digital biomarkers of blunted affect and mood shown to reflect disease severity.
 
