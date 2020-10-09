@@ -27,7 +27,9 @@ Schizophrenia has been shown to be associated with changes in motor functioning 
 7. 	Maes M, Sirivichayakul S, Kanchanatawan B, Carvalho AF. In schizophrenia, psychomotor retardation is associated with executive and memory impairments, negative and psychotic symptoms, neurotoxic immune products and lower natural IgM to malondialdehyde. World J Biol Psychiatry Off J World Fed Soc Biol Psychiatry. 2020 Feb 7;1–19.
 8. 	Winograd-Gurvich C, Fitzgerald PB, Georgiou-Karistianis N, Bradshaw JL, White OB. Negative symptoms: A review of schizophrenia, melancholic depression and Parkinson’s disease. Brain Res Bull [Internet]. 2006 Oct 16 [cited 2020 Apr 27];70(4):312–21. Available from: http://www.sciencedirect.com/science/article/pii/S0361923006002000
 9. 	Mattes RM, Schneider F, Heimann H, Birbaumer N. Reduced emotional response of schizophrenic patients in remission during social interaction. Schizophr Res [Internet]. 1995 Nov 1 [cited 2020 Sep 2];17(3):249–55. Available from: http://www.sciencedirect.com/science/article/pii/0920996495000143
+
 10. 	Mandal MK, Pandey R, Prasad AB. Facial expressions of emotions and schizophrenia: a review. Schizophr Bull. 1998;24(3):399–412.
+
 11. 	Schwartz B, Rosse R, Veazey C, Deutsch S. Impaired motor skill learning in schizophrenia: implications for corticostriatal dysfunction. Biol Psychiatry. 1996;39(:241):8.
 12. 	Kohler CG, Martin EA, Milonova M, Wang P, Verma R, Brensinger CM, et al. Dynamic evoked facial expressions of emotions in schizophrenia. Schizophr Res [Internet]. 2008 Oct [cited 2020 Sep 2];105(1–3):30–9. Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2879330/
 13. 	Kohler CG, Martin EA, Stolar N, Barrett FS, Verma R, Brensinger C, et al. Static posed and evoked facial expressions of emotions in schizophrenia. Schizophr Res [Internet]. 2008 Oct 1 [cited 2020 Sep 2];105(1):49–60. Available from: http://www.sciencedirect.com/science/article/pii/S0920996408002272
