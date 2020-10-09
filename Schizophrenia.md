@@ -4,15 +4,15 @@ Schizophrenia is characterized by distortions in thinking, perception, emotions,
 
 Patients with schizophrenia show blunted affect i.e. decreased expressivity in the face [3,4], a possible result of psychomotor retardation and changes in mood [5–8]. In addition to blunted affect, patients show increased expressivity of negative emotions both during free behavior and expressions evoked on cue [9–13]. Using a computer vision-based approach to the Facial Action Coding System [14–16], OpenDBM objectively quantifies facial expressivity and derives digital biomarkers of blunted affect and mood shown to reflect disease severity.
 
-###Acoustic properties of voice 
+### Acoustic properties of voice 
 
 Analysis of the voice of individuals with schizophrenia has revealed distinct acoustic properties that are indicative of schizophrenia severity [17,18]. These properties, recorded both during free speech and sustained vowel phonations, include loudness, fundamental and formant frequencies, jitter, and shimmer [19–21]. OpenDBM uses established digital signal processing tools [22] to measure properties of voice as biomarkers of schizophrenia that can be used to assess disease severity and treatment response. 
 
-###Characteristics of speech
+### Characteristics of speech
 
 Observation of speech in individuals with schizophrenia has revealed measurable characteristics that are indicative of disease severity [23,24]. This includes speech characteristics such as the rate of speech, the length of pauses between words, lexical diversity, and the overall emotional valence of speech [25–29]. Note: The current version of OpenDBM does not transcribe speech or calculate NLP features but we're hoping future versions will.
 
-###Patterns of movement 
+### Patterns of movement 
 
 Schizophrenia has been shown to be associated with changes in motor functioning [30,31]. Indeed, the use of tools such as wearables for proxy measurement of motor functioning is gaining popularity [32–34]. OpenDBM instead uses computer vision-based quantification of head movement and positioning [14,15] as proxies of motor functioning. These behaviors have existing support in the literature as having a direct relationship to symptom severity and can be used as digital biomarkers of schizophrenia [35–37].
 
