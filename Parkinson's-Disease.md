@@ -8,9 +8,9 @@ Facial masking, or decreased facial muscle activity, is a core symptom of PD [1]
 facial masking as variability in movement of facial landmarks captured on the patients face
 (Figure 1). Facial masking is quantified longitudinally in response to treatment.
 
+![](https://github.com/TadasBaltrusaitis/OpenFace/raw/master/imgs/landmark_scheme_68.png)
 
-
-Figure 1: Facial landmarks superimposed on participant’s face using computer vision:
+Figure 1: Facial landmarks superimposed on participant’s face using computer vision.
 
 ### Asymmetric masking
 
