@@ -39,7 +39,7 @@ OpenDBM uses computer vision-based quantification of head movement and positioni
 18. Shiner B, D’Avolio LW, Nguyen TM, Zayed MH, Watts BV, Fiore L. Automated classification of psychotherapy note text: implications for quality assessment in PTSD care: NLP of PTSD psychotherapy notes. J Eval Clin Pract. 2012 Jun;18(3):698–701.
 19. Gray RM, Liotta RF. PTSD: Extinction, reconsolidation, and the visual-kinesthetic dissociation protocol. Traumatology. 2012;18(2):3–16.
 20. Calvo RA, Milne DN, Hussain MS, Christensen H. Natural language processing in mental health applications using non-clinical texts. Nat Lang Eng. 2017 Sep;23(5):649–85.
-21. 	Shiner B, D’Avolio LW, Nguyen TM, Zayed MH, Young-Xu Y, Desai RA, et al. Measuring use of evidence based psychotherapy for posttraumatic stress disorder. Adm Policy Ment Health. 2013 Jul;40(4):311–8.
+21. Shiner B, D’Avolio LW, Nguyen TM, Zayed MH, Young-Xu Y, Desai RA, et al. Measuring use of evidence based psychotherapy for posttraumatic stress disorder. Adm Policy Ment Health. 2013 Jul;40(4):311–8.
 22. Kertzman S, Avital A, Weizman A, Segal M. Intrusive trauma recollections is associated with impairment of interference inhibition and psychomotor speed in PTSD. Compr Psychiatry. 2014 Oct;55(7):1587–94.
 23. van de Kamp MM, Emck C, Cuijpers P, Beek PJ. A psychomotor diagnostic instrument for patients with post-traumatic stress disorder. Body Mov Dance Psychother. 2018 Jan 2;13(1):33–49.
 24. Casada JH, Roache JD. Behavioral Inhibition and Activation in Posttraumatic Stress Disorder: J Nerv Ment Dis. 2005 Feb;193(2):102–9.
