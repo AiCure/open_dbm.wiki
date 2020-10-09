@@ -35,7 +35,7 @@ Disease manifests itself in observable ways and clinicians have traditionally re
 * [Schizophrenia](https://github.com/AiCure/open_dbm/wiki/Schizophrenia) 
 * [Parkinson's Disease](https://github.com/AiCure/open_dbm/wiki/Parkinson's-Disease)
 * [Post-Traumatic Stress Disorder](https://github.com/AiCure/open_dbm/wiki/Post-Traumatic-Stress-Disorder)
-* Chronic fatigue
+* [Chronic Fatigue](https://github.com/AiCure/open_dbm/wiki/Fatigue)
 * Pain and anxiety
 
 ## License
