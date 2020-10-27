@@ -1,4 +1,4 @@
-**This page attempts to list all publications that use OpenDBM. If your publication is not listed here, please contact help@aicure.com to have it appended.**
+**This page attempts to list all publications that use OpenDBM. If your publication is not listed here, please contact opendbm@aicure.com to have it appended.**
 
 ***
 
