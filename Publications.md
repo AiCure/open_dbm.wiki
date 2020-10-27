@@ -1,6 +1,7 @@
 **This page attempts to list all publications that use OpenDBM. If your publication is not listed here, please contact opendbm@aicure.com to have it appended.**
 
 ***
+Galatzer-Levy, I. R., Abbas, A., Ries, A., Homan, S., Koesmahargyo, V., Yadav, V., Colla, M., Scheerer, H., Vetter, S., Seifritz, E., Scholz, U., & Kleim, B. (2020). Validation of Visual and Auditory Digital Markers of Suicidality in Acutely Suicidal Psychiatric In-Patients. MedRxiv.
 
 Galatzer-Levy, I., Abbas, A., Yadav, V., Koesmahargyo, V., Aghjayan, A., Marecki, S., ... & Sauder, C. (2020). Remote digital measurement of visual and auditory markers of Major Depressive Disorder severity and treatment response. medRxiv.
 
