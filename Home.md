@@ -1,6 +1,8 @@
 # OpenDBM
 
-**[Click here to watch a recording of the most recent webinar on the launch of OpenDBM.](https://youtu.be/PNS-TQX5CFc)**
+** Dec 2020 – [OpenDBM Version 2.0 Release Notes! ](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.umkq0cvc5la)**
+
+** Oct 2020 – [Click here to watch a recording of the most recent webinar on the launch of OpenDBM.](https://youtu.be/PNS-TQX5CFc)**
 
 OpenDBM is an open-source tool for measurement of digital biomarkers from video and audio of patient behavior. It is built on existing software packages used ubiquitously to quantify behavioral characteristics. 
 
