@@ -80,7 +80,7 @@ A point that was mentioned earlier and cannot be emphasized enough is that OpenD
 
 ## License
 
-OpenDBM is published under the GNU AGPL 3.0 license.
+OpenDBM is published under the [GNU AGPL 3.0 license](https://github.com/AiCure/open_dbm/blob/master/license.txt).
 
 ## People
 
