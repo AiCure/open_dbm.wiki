@@ -64,13 +64,13 @@ If you’re thinking about contributing to OpenDBM––to which we say kudos–
 
 ## Publications 
 
+**[Click here for a full list of publications that have used OpenDBM.](https://docs.google.com/spreadsheets/u/2/d/1pRBWCCFMbEgZNQzm2Litm3RUQ6glwUwswrqGDePMvh0/edit#gid=0)**
+
 We’re in the middle of writing an article on OpenDBM that folks can reference in their work (Yes I’ve made it public as to encourage me to get it done sooner rather than later––please shame me if it’s not finished yet).
 
 Meanwhile, we kindly ask that you reference the OpenDBM GitHub repository if you’re using it in any work that you may be writing or presenting.
 
 Most importantly, we would like to maintain a central repository of publications that have relied on OpenDBM as a measurement tool. If you have one (*nice*), please [submit it using this form](https://forms.gle/47qm4hVSqc6HyXcr9).
-
-**[Click here for a full list of publications that have used OpenDBM.](https://docs.google.com/spreadsheets/u/2/d/1pRBWCCFMbEgZNQzm2Litm3RUQ6glwUwswrqGDePMvh0/edit#gid=0)**
 
 ## Acknowledgements
 
