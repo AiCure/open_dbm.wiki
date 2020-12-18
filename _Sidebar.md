@@ -24,4 +24,4 @@
 
 Original contributions by Vijay Yadav and Anzar Abbas
 
-Contact us at opendbm@aicure.com
+Contact us at opendbm@aicure.com.
