@@ -22,6 +22,6 @@
 
 [Submit to the list of publications](https://forms.gle/csHJJreWBZiK7DQj7)
 
-Original contributions by Vijay Yadav and Anzar Abbas
+Original contributions by **Vijay Yadav** and **Anzar Abbas**.
 
 Contact us at opendbm@aicure.com.
