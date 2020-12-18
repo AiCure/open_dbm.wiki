@@ -18,17 +18,17 @@ Only by doing so can academia, healthcare, and industry collaborate effectively 
 
 ## Getting Started
 
-* If you are someone who is unfamiliar with programming and have not used GitHub before, we’ve written [installation instructions](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.lefcdhxi8pgg) that assume no prior knowledge––and created an [instructional video](https://youtu.be/CfNFBcf41u0) as well.  
+If you are someone who is unfamiliar with programming and have not used GitHub before, we’ve written [installation instructions](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.lefcdhxi8pgg) that assume no prior knowledge––and created an [instructional video](https://youtu.be/CfNFBcf41u0) as well.  
 
-* If you are already comfortable with programming, you can jump right in to the [installation instructions for pros](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.8gx8hrjefmg8); you’ll notice that installation only requires two steps and is fairly straightforward.
+If you are already comfortable with programming, you can jump right in to the [installation instructions for pros](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.8gx8hrjefmg8); you’ll notice that installation only requires two steps and is fairly straightforward.
 
-* Once you’ve got OpenDBM installed and set up on your system, you can follow our [instructions on processing data](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.y3kacab2pezf) and can subsequently lean on a [video](https://www.youtube.com/watch?v=QQY_QA1Y5BM) we created on a sample data analysis.
+Once you’ve got OpenDBM installed and set up on your system, you can follow our [instructions on processing data](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.y3kacab2pezf) and can subsequently lean on a [video](https://www.youtube.com/watch?v=QQY_QA1Y5BM) we created on a sample data analysis.
 
-* We’ve learned that most video and audio data needs to first pass through some checks before it can be used to calculate digital biomarkers. We’ve written [guidelines](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.1ona3iz3jfmt) on how researchers can best do this.
+We’ve learned that most video and audio data needs to first pass through some checks before it can be used to calculate digital biomarkers. We’ve written [guidelines](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.1ona3iz3jfmt) on how researchers can best do this.
 
-* If you’re an OpenDBM pro and scoffed at all the points above, maybe you should contribute to the package ;) We suggest you turn to our [code of conduct](https://github.com/AiCure/open_dbm/blob/master/CODE_OF_CONDUCT.md) and [contribution guidelines](https://github.com/AiCure/open_dbm/blob/master/CONTRIBUTING.md)––and definitely [reach out to us](mailto:opendbm@aicure.com).
+If you’re an OpenDBM pro and scoffed at all the points above, maybe you should contribute to the package ;) We suggest you turn to our [code of conduct](https://github.com/AiCure/open_dbm/blob/master/CODE_OF_CONDUCT.md) and [contribution guidelines](https://github.com/AiCure/open_dbm/blob/master/CONTRIBUTING.md)––and definitely [reach out to us](mailto:opendbm@aicure.com).
 
-* Finally, you might have noticed at this point that most of the links in this section will point you to the exact same place i.e. [OpenDBM's detailed documentation](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.rxr2y5t62mwa). More on this below.
+Finally, you might have noticed at this point that most of the links in this section will point you to the exact same place i.e. [OpenDBM's detailed documentation](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.rxr2y5t62mwa). More on this below.
 
 ## Documentation
 
