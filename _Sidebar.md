@@ -2,7 +2,7 @@
 
 ***
 
-[Documentation](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.rxr2y5t62mwa)
+**[Documentation](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.rxr2y5t62mwa)**
 
 [Installation](https://docs.google.com/document/d/1O6OUSY9FHFCZfpIWu3Kgg0Q_dyp073xjjQ2K3viEffU/edit#heading=h.7x9784t2bt4e)
 
@@ -18,7 +18,7 @@
 
 ***
 
-[Sign up for the OpenDBM listserv](https://forms.gle/FyJ9LmTzXNqavbSN6)
+**[Sign up for the OpenDBM listserv](https://forms.gle/FyJ9LmTzXNqavbSN6)**
 
 [Submit to the list of publications](https://forms.gle/csHJJreWBZiK7DQj7)
 
