@@ -18,7 +18,7 @@
 
 ***
 
-**[Sign up for the OpenDBM listserv](https://forms.gle/FyJ9LmTzXNqavbSN6)**
+**[Sign up for the OpenDBM listserv](https://docs.google.com/forms/d/e/1FAIpQLScKUCdYdK9UTd569IuF3O8Q2A9fXuMJ5z9wXbX4r5yzcwfphQ/viewform?fbzx=-1747756377554914236&pli=1)**
 
 [Submit to the list of publications](https://forms.gle/csHJJreWBZiK7DQj7)
 
